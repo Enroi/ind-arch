@@ -1,0 +1,86 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Страница-1" id="YrgDWPIiOpZgH9D-4CTh">
+    <mxGraphModel dx="983" dy="580" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;verticalAlign=top;" value="GATE Spring Boot 4" vertex="1">
+          <mxGeometry height="360" width="470" x="350" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-2" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-39" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="Urhaijwa6hkiMAV_wb_9-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="110" as="sourcePoint" />
+            <mxPoint x="550" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-3" connectable="0" parent="Urhaijwa6hkiMAV_wb_9-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=0;strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="HTTP&lt;b&gt;S&lt;/b&gt; XML" vertex="1">
+          <mxGeometry relative="1" x="0.0143" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-4" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-39" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.25;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="Urhaijwa6hkiMAV_wb_9-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="477" y="130" as="sourcePoint" />
+            <mxPoint x="260" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-5" connectable="0" parent="Urhaijwa6hkiMAV_wb_9-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=0;strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="HTTP&lt;b&gt;S&lt;/b&gt; (true/false)" vertex="1">
+          <mxGeometry relative="1" x="0.0143" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="Level - REST Controllers" vertex="1">
+          <mxGeometry height="60" width="430" x="370" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="Level - Input convertations from XML to DB objects" vertex="1">
+          <mxGeometry height="60" width="430" x="370" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="Level - Save to DB" vertex="1">
+          <mxGeometry height="60" width="430" x="370" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="ADMIN UI" vertex="1">
+          <mxGeometry height="190" width="190" x="50" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-11" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-6" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="Urhaijwa6hkiMAV_wb_9-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="340" as="sourcePoint" />
+            <mxPoint x="890" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-12" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-7" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="Urhaijwa6hkiMAV_wb_9-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="460" as="sourcePoint" />
+            <mxPoint x="530" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-14" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-8" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="Urhaijwa6hkiMAV_wb_9-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="460" as="sourcePoint" />
+            <mxPoint x="530" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-15" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-7" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="Urhaijwa6hkiMAV_wb_9-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="460" as="sourcePoint" />
+            <mxPoint x="530" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-18" edge="1" parent="1" source="Urhaijwa6hkiMAV_wb_9-10" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.998;exitY=0.287;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" target="Urhaijwa6hkiMAV_wb_9-6" value="HTTP / REST">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="330" as="sourcePoint" />
+            <mxPoint x="250" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="Micro-Front" vertex="1">
+          <mxGeometry height="50" width="170" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=none;" value="Программа генерации XML файлов" vertex="1">
+          <mxGeometry height="60" width="430" x="370" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Urhaijwa6hkiMAV_wb_9-40" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Правила разделения слоев&lt;/h1&gt;&lt;p&gt;В приложении каждый слой знает ТОЛЬКО о низлежащем слое.&lt;/p&gt;&lt;p&gt;Нет взаимодействий через слои.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Нет взаимодействия низлежащего слоя с вышестоящим.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Все действия только сверху вниз.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="170" width="470" x="350" y="610" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
